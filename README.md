@@ -1,73 +1,118 @@
-# Welcome to your Lovable project
+# CivicSense – AI‑Powered Smart Civic Issue Reporting System
 
-## Project info
+CivicSense is an AI‑driven web platform designed to improve how urban and rural local bodies manage civic complaints. The system enables citizens to report real‑world civic issues using live image capture and location tagging, while Artificial Intelligence verifies, classifies, and prioritizes complaints to help authorities respond faster and more effectively.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+---
 
-## How can I edit this code?
+## Problem Statement
 
-There are several ways of editing your application.
+Municipal authorities receive a large volume of civic complaints through inefficient and unverified platforms. Fake, duplicate, and low‑priority complaints consume administrative resources, while critical issues remain unresolved due to lack of prioritization. Existing systems also fail to track recurring problem areas, resulting in delayed responses and poor resource allocation.
 
-**Use Lovable**
+---
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## Solution Overview
 
-Changes made via Lovable will be committed automatically to this repo.
+CivicSense provides an intelligent, automated complaint management system that:
+- Verifies complaint authenticity using AI
+- Detects fake and duplicate submissions
+- Classifies issue types automatically
+- Assigns severity and priority levels
+- Clusters similar complaints
+- Supports data‑driven civic planning
 
-**Use your preferred IDE**
+---
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## Key Features
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+### Citizen Portal
+- Live camera‑based issue reporting
+- Automatic location detection using OpenStreetMap
+- Interactive map with draggable marker
+- Simple and accessible reporting interface
+- Complaint submission status tracking
 
-Follow these steps:
+### Authority Dashboard
+- Verified complaint feed with image preview
+- Issue type classification
+- Severity and priority indicators
+- Duplicate complaint clustering
+- Filters by issue type and severity
+- Status updates for resolution tracking
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+### AI Capabilities (MVP)
+- AI‑based image verification
+- Fake and proxy complaint detection
+- Automatic severity & priority scoring
+- Duplicate complaint clustering
+- Predictive analytics for recurring civic issues
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+---
 
-# Step 3: Install the necessary dependencies.
-npm i
+## System Architecture (High Level)
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+Citizen Web App  
+→ Backend API  
+→ AI Processing Service  
+→ Database  
+→ Authority Dashboard
 
-**Edit a file directly in GitHub**
+---
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## Tech Stack
 
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
+### Frontend
+- React.js
 - Tailwind CSS
+- Leaflet.js (OpenStreetMap integration)
 
-## How can I deploy this project?
+### Backend
+- Node.js
+- Express.js
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+### Database
+- PostgreSQL / MongoDB
 
-## Can I connect a custom domain to my Lovable project?
+### AI & Image Processing
+- Python
+- CNN‑based image classification
+- OpenCV
+- PyTorch / TensorFlow (mocked in MVP)
 
-Yes, you can!
+### Authentication & Security
+- JWT‑based authentication
+- Role‑based access (Citizen / Authority)
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+---
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+## MVP Scope
+
+✔ AI‑based complaint verification  
+✔ Fake and duplicate complaint detection  
+✔ Severity and priority scoring  
+✔ Complaint clustering  
+✔ Intelligent prioritization (not first‑come based)  
+✔ Interactive maps and dashboards  
+
+---
+
+## Social Impact
+
+- Faster resolution of high‑risk civic issues  
+- Reduced administrative workload  
+- Better planning through data insights  
+- Improved transparency and public trust  
+- Practical application of AI for social good  
+
+---
+
+## How to Run (Prototype)
+
+```bash
+# Install dependencies
+npm install
+
+# Start frontend
+npm start
+
+# Start backend
+node server.js
