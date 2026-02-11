@@ -100,7 +100,7 @@ const Index = () => {
       {/* Footer */}
       <footer className="border-t bg-card py-8">
         <div className="container text-center text-sm text-muted-foreground">
-          Copyright © 2026 SmartCivic
+          Copyright © 2026 CivicPulse
         </div>
       </footer>
     </div>
